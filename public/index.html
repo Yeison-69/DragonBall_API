@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dragon Ball API Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Dragon Ball API 🟠</h1>
+
+  <!-- Login -->
+  <section>
+    <h2>Login</h2>
+    <form id="loginForm">
+      <input type="text" id="username" placeholder="Usuario" required>
+      <input type="password" id="password" placeholder="Contraseña" required>
+      <button type="submit">Iniciar sesión</button>
+    </form>
+    <p id="loginStatus"></p>
+  </section>
+
+  <!-- Lista de personajes -->
+  <section>
+    <h2>Personajes</h2>
+    <div id="lista"></div>
+  </section>
+
+  <!-- Crear personaje -->
+  <section>
+    <h2>Nuevo personaje</h2>
+    <form id="crearForm">
+      <input type="text" id="nombre" placeholder="Nombre" required>
+      <input type="text" id="raza" placeholder="Raza" required>
+      <input type="number" id="universo" placeholder="Universo" required>
+      <input type="text" id="transformacion" placeholder="Transformación (opcional)">
+      <input type="text" id="imagen" placeholder="URL de imagen (opcional)">
+      <button type="submit">Añadir</button>
+    </form>
+  </section>
+
+  <!-- Formulario de actualización -->
+  <section>
+    <h2>Actualizar personaje</h2>
+    <form id="updateForm">
+      <input type="text" id="updateId" placeholder="ID del personaje" required>
+      <input type="text" id="newTransformacion" placeholder="Nueva transformación">
+      <button type="submit">Actualizar</button>
+    </form>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
